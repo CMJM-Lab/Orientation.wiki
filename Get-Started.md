@@ -15,6 +15,6 @@ Set up your GitHub profile and accept your invitation to join the CMJM-lab GitHu
 2. Join the lab’s Slack workspace (an invite will be sent to your email). Set up your profile and join the lab-specific channels.
 
 ## Software & Environment Setup
-Refer to the [Software & Environment Setup Guide PDF](url) for step-by-step instructions.
+Refer to the [Software & Environment Setup Guide PDF](docs/Pre-class Preparation (Unit B and P).pdf) for step-by-step instructions.
 
 
