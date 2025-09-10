@@ -3,7 +3,7 @@
 ##  CMJM Lab 
 _Welcome to the **CMJM lab**. This is your step-by-step onboarding guide for the new students._
 ###  Department website 
-For any important announcements and resources, visit the official -[Department Website.](https://smartmhi.ntu.edu.tw/)
+For any important announcements and resources, visit the official -[Program Website.](https://smartmhi.ntu.edu.tw/)
 
 ### Advisor Consent Form 
 Complete the Advisor Consent Form -[Download here (PDF)](https://www.dropbox.com/scl/fi/x8fjs9iomyw97y0ouore6/DA-1-Advisor-Consent-Form.doc?rlkey=3rjo4g62v6b6kng4594digqh9&e=1&dl=0)
