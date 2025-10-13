@@ -34,11 +34,11 @@ Link: [RStudio Keyboard Shortcuts Video](https://www.youtube.com/watch?v=U373PGg
 
 If you want to learn Vim commands, here are two interactive websites:
 
-* [Vim Adventures](https://vim-adventures.com/)
- – This is a game for learning Vim commands, but it requires a paid license.
-
 * [Vim Hero](https://www.vim-hero.com/)
  – This one is also for learning Vim commands and is very interactive and easy.
+
+* [Vim Adventures](https://vim-adventures.com/)
+ – This is a game for learning Vim commands, but it requires a paid license.
 
 ***
 
