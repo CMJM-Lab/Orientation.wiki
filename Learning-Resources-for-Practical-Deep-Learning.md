@@ -43,3 +43,9 @@ Implementation Approach:
 
 ### 5. DeepDR Implementation
 Following foundational training, the next stage involves implementing DeepDR (Deep Learning-based Drug Response Prediction).
+
+### some extra online courses for deep learning and machine learning.
+[https://cloud.google.com/learn/training/](https://cloud.google.com/learn/training/machinelearning-ai)[machinelearning-ai](https://cloud.google.com/learn/training/machinelearning-ai)
+[ttps://www.coursera.org/learn/](https://www.coursera.org/learn/fundamentals-of-machine-learning)[fundamentals-of-machine-learning](https://www.coursera.org/learn/fundamentals-of-machine-learning)
+[https://www.codecademy.com/catalog/subject/](https://www.codecademy.com/catalog/subject/machine-learning)[machine-learning](https://www.codecademy.com/catalog/subject/machine-learning)
+[https://www.coursera.org/specializations/machine-learning-introduction?action=](https://www.coursera.org/specializations/machine-learning-introduction?action=enroll)[enroll](https://www.coursera.org/specializations/machine-learning-introduction?action=enroll)
