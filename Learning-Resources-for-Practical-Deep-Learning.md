@@ -45,8 +45,12 @@ Implementation Approach:
 Following foundational training, the next stage involves implementing DeepDR (Deep Learning-based Drug Response Prediction).
 
 ### some extra online courses for deep learning and machine learning.
-[https://cloud.google.com/learn/training/](https://cloud.google.com/learn/training/machinelearning-ai)
-[machinelearning-ai](https://cloud.google.com/learn/training/machinelearning-ai)
-[ttps://www.coursera.org/learn/](https://www.coursera.org/learn/fundamentals-of-machine-learning)[fundamentals-of-machine-learning](https://www.coursera.org/learn/fundamentals-of-machine-learning)
-[https://www.codecademy.com/catalog/subject/](https://www.codecademy.com/catalog/subject/machine-learning)[machine-learning](https://www.codecademy.com/catalog/subject/machine-learning)
-[https://www.coursera.org/specializations/machine-learning-introduction?action=](https://www.coursera.org/specializations/machine-learning-introduction?action=enroll)[enroll](https://www.coursera.org/specializations/machine-learning-introduction?action=enroll)
+* [https://cloud.google.com/learn/training/](https://cloud.google.com/learn/training/machinelearning-ai)
+* [machinelearning-ai](https://cloud.google.com/learn/training/machinelearning-ai)
+* [ttps://www.coursera.org/learn/](https://www.coursera.org/learn/fundamentals-of-machine-learning)
+* [fundamentals-of-machine-learning](https://www.coursera.org/learn/fundamentals-of-machine-learning)
+* [https://www.codecademy.com/catalog/subject/machine-learning](https://www.codecademy.com/catalog/subject/machine-learning)
+* [https://www.coursera.org/specializations/machine-learning-introduction](https://www.coursera.org/specializations/machine-learning-introduction)
+* [pytorch fundamentals](https://www.coursera.org/learn/pytorch-fundamentals)
+* [https://www.coursera.org/professional-certificates/pytorch-for-deep-learning](https://www.coursera.org/professional-certificates/pytorch-for-deep-learning)
+* [https://www.coursera.org/professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow](https://www.coursera.org/professional-certificates/ibm-deep-learning-with-pytorch-keras-tensorflow)
